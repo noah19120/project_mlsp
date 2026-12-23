@@ -1,0 +1,13 @@
+Setting,Comparison,Metric,Mean difference,95% CI,Significant,Queries where A better,Queries where B better
+Original pool (262),Sentence Transformer − Character TF-IDF,AP,-0.025820736591141077,"[-0.051, -0.008]",True,0,20
+Original pool (262),Sentence Transformer − Character TF-IDF,RR,-0.014079728583545378,"[-0.031, -0.002]",True,0,5
+Original pool (262),Sentence Transformer − Word TF-IDF,AP,-0.025820736591141077,"[-0.051, -0.008]",True,0,20
+Original pool (262),Sentence Transformer − Word TF-IDF,RR,-0.014079728583545378,"[-0.031, -0.002]",True,0,5
+Original pool (262),Character TF-IDF − Word TF-IDF,AP,0.0,"[+0.000, +0.000]",False,0,0
+Original pool (262),Character TF-IDF − Word TF-IDF,RR,0.0,"[+0.000, +0.000]",False,0,0
+Full pool (with extra distractors),Sentence Transformer − Character TF-IDF,AP,-0.056735640478214236,"[-0.079, -0.037]",True,51,149
+Full pool (with extra distractors),Sentence Transformer − Character TF-IDF,RR,-0.041195045715825704,"[-0.061, -0.023]",True,43,82
+Full pool (with extra distractors),Sentence Transformer − Word TF-IDF,AP,-0.04915488476639727,"[-0.072, -0.030]",True,62,146
+Full pool (with extra distractors),Sentence Transformer − Word TF-IDF,RR,-0.03544298850844471,"[-0.055, -0.018]",True,50,80
+Full pool (with extra distractors),Character TF-IDF − Word TF-IDF,AP,0.007580755711816963,"[+0.003, +0.013]",True,51,25
+Full pool (with extra distractors),Character TF-IDF − Word TF-IDF,RR,0.005752057207380993,"[+0.001, +0.012]",True,34,20

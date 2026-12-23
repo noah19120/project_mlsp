@@ -1,0 +1,7 @@
+Model,Mean positive similarity,Mean negative similarity,Mean margin,Triplet accuracy,Cluster macro accuracy,Ties,Evaluation
+Character TF-IDF,0.6623,0.0753,0.587,1.0,1.0,0,Baseline
+Character TF-IDF,0.6528134342007565,0.15099579821258377,0.5018176359881726,1.0,1.0,0,Hard Negatives
+Sentence Transformer,0.8438,0.2126,0.6312,1.0,1.0,0,Baseline
+Sentence Transformer,0.8438252210617065,0.34808042645454407,0.49574485421180725,0.9858156028368794,0.9815972222222221,0,Hard Negatives
+Word TF-IDF,0.6599,0.067,0.5929,1.0,1.0,0,Baseline
+Word TF-IDF,0.6701113058543249,0.18152521992355064,0.4885860859307742,1.0,1.0,0,Hard Negatives

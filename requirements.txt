@@ -1,0 +1,14 @@
+impresso
+sentence-transformers
+torch
+scikit-learn
+pandas
+numpy
+matplotlib
+rapidfuzz
+langdetect
+sentencepiece
+sacremoses
+datasets
+tqdm
+jupyter
